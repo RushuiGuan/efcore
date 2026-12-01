@@ -26,7 +26,7 @@ namespace Crm.Admin {
 		public override async Task<int> InvokeAsync(CancellationToken cancellationToken) {
 			var company = await repository.GetCompanyByName(parameters.Name, cancellationToken);
 			if (company != null) {
-				company.Print(null, false);
+				company.Print(false);
 			}
 			return 0;
 		}

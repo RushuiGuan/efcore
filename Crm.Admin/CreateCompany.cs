@@ -33,7 +33,7 @@ namespace Crm.Admin {
 			};
 			var company = service.CreateNewCompany(request);
 			await repository.SaveChangesAsync(cancellationToken);
-			company.Print(null, false);
+			company.Print(false);
 			return 0;
 		}
 	}
